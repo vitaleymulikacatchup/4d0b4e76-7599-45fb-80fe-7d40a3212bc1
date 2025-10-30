@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/ThemeProvider";
 import NavbarStyleMinimal from '@/components/navbar/NavbarStyleMinimal';
@@ -10,7 +10,7 @@ import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCar
 import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterBase from '@/components/sections/footer/FooterBase';
-import { Award, ChefHat, Users, Star, MapPin } from "lucide-react";
+import { Award, ChefHat, Users, Star, MapPin, Instagram, Facebook } from "lucide-react";
 
 export default function Home() {
   return (
@@ -120,11 +120,11 @@ export default function Home() {
               imageAlt: "Portrait of Marco Rossi, Head Chef",
               socialLinks: [
                 {
-                  icon: "Instagram",
+                  icon: Instagram,
                   url: "https://instagram.com/marcorossi"
                 },
                 {
-                  icon: "Facebook",
+                  icon: Facebook,
                   url: "https://facebook.com/bellavistapizzeria"
                 }
               ]
@@ -137,7 +137,7 @@ export default function Home() {
               imageAlt: "Giuseppe Bianchi tossing pizza dough",
               socialLinks: [
                 {
-                  icon: "Instagram",
+                  icon: Instagram,
                   url: "https://instagram.com/giuseppepizza"
                 }
               ]
